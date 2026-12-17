@@ -565,6 +565,7 @@
       `⏱ ${clockText(Math.floor(elapsed()))}${hintsUsed === 0 ? " · no hints" : ""}`,
     ];
     if (streak > 1) lines.push(`🔥 ${streak}-day streak`);
+    lines.push("🎁 First month of Snug Club is free on iPhone");
     lines.push("Your turn: https://snugpuzzle.com/daily"); // same last line as the app's share
     const text = lines.join("\n");
     try {

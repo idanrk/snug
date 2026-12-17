@@ -4,7 +4,7 @@
 
 - Made by Idan Chen Rokach, an independent developer. Released on the App Store on October 20, 2026.
 - Free: the daily puzzle (the same for everyone each day), levels 1 to 100, the daily streak, widgets, Game Center leaderboards and achievements, and a hint jar that refills over time.
-- Snug Club (monthly or yearly with a free week, or a one-time lifetime purchase) adds two extra dailies a day (Pairs: two critters per row, column and color; Stumps: numbered stumps count neighboring critters), levels 101 to 300, the daily archive, unlimited hints and all board themes.
+- Snug Club ($14.99 a year with a free week, which is $1.25/month, $2.99 a month, or $29.99 once for lifetime) adds two extra dailies a day (Pairs: two critters per row, column and color; Stumps: numbered stumps count neighboring critters), levels 101 to 300, the daily archive, unlimited hints and all board themes.
 - Hints explain the reasoning behind the next step instead of just revealing it, so players learn techniques.
 - 56 collectible critters (hedgehogs, owls, frogs, foxes, mice, bears, penguins and more), 300 hand-checked levels from 4 by 4 to 10 by 10, offline play, iCloud sync, dark mode and color-blind patterns.
 - The app is in English. Its App Store listing is available in English, Spanish, French, German, Italian, Portuguese, Japanese, Korean and Traditional Chinese.
